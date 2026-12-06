@@ -415,7 +415,8 @@ header .nav{width:calc(100% - 32px);max-width:1172px;min-height:72px;padding:0 2
 header.scrolled .nav{background:rgba(4,19,56,.96)}
 header .logo-mark{height:36px}
 .hero{margin-top:calc(-1 * var(--hh));padding-top:calc(var(--hh) + 64px)}
-section[id]{scroll-margin-top:calc(var(--hh) - 40px)}
+section[id]{scroll-margin-top:0}
+@media (max-width:1000px){section[id]{padding-top:calc(var(--hh) + 8px)}}
 @media (max-width:1000px){header .nav{padding:12px 20px;row-gap:4px}.hero{padding-top:calc(var(--hh) + 40px)}}
 @media (max-width:640px){header{padding:10px 0}header .nav{width:calc(100% - 20px);padding:10px 16px}header .logo-mark{height:30px}header nav ul{gap:20px}}
 
@@ -601,7 +602,7 @@ header.away{transform:translateY(-110%)}
       </div>
     </div>
     <div class="legal">
-      <span>© 2021–2026 ER SOFT · Kosovo</span>
+      <span>© 2021 ER SOFT · Kosovo</span>
       <span>Microsoft, Dynamics 365, Business Central and AppSource are trademarks of the Microsoft group of companies.</span>
     </div>
   </div>
